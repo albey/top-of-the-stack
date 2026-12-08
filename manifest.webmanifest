@@ -1,0 +1,13 @@
+{
+  "name": "Top of the Stack",
+  "short_name": "Top Stack",
+  "description": "The 10 AI stories that matter today.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#1b1b1f",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "policy":     { "label": "policy",     "light": "#257de0", "dark": "#338ced", "about": "Regulation, law, courts, geopolitics, export controls, government use of AI" },
+  "hardtech":   { "label": "hardtech",   "light": "#f47230", "dark": "#e76624", "about": "Chips, compute, data centres, energy, robotics, devices, infrastructure" },
+  "product":    { "label": "product",    "light": "#00b894", "dark": "#00a888", "about": "Model and product launches, features, open-source releases, developer tools, standards" },
+  "finance":    { "label": "finance",    "light": "#f2a600", "dark": "#d28e05", "about": "Funding, valuations, M&A, earnings, markets, business models, deals" },
+  "humanistic": { "label": "humanistic", "light": "#ee7fac", "dark": "#e24d8b", "about": "Work, jobs, education, culture, creativity, health, ethics, how people live with AI" },
+  "research":   { "label": "research",   "light": "#6a4ce2", "dark": "#9887ef", "about": "Papers, benchmarks, scientific results, AI for science and maths" },
+  "safety":     { "label": "safety",     "light": "#ec4647", "dark": "#eb6263", "about": "Alignment, security, misuse, cyber, risk, pause and pacing debates" }
+}

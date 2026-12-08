@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top of the Stack · the 10 AI stories that matter today</title>
+  <meta name="description" content="Ten AI stories a day, ranked by impact, tagged by topic, with why each one matters.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151517" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Top of the Stack" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // Apply the saved theme before first paint
+    try { const t = localStorage.getItem("tots.theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the stories</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="logo" href="#/" aria-label="Top of the Stack, today">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="5" width="20" height="5" rx="2.5" class="l1"/><rect x="6" y="13.5" width="20" height="5" rx="2.5" class="l2"/><rect x="6" y="22" width="20" height="5" rx="2.5" class="l3"/></svg>
+        <span>Top of the Stack</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#/" data-nav="today">Today</a>
+        <a href="#/archive" data-nav="archive">Archive</a>
+        <a href="#/trends" data-nav="trends">Trends</a>
+        <a href="#/saved" data-nav="saved">Saved<span class="badge" id="saved-count" hidden></span></a>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="search-btn" type="button" aria-label="Search the archive (/)" title="Search (/)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch light or dark theme (t)" title="Theme (t)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><p class="empty">Top of the Stack needs JavaScript to load the day's stories. The <a href="feed.xml">RSS feed</a> works without it.</p></noscript>
+    <p class="empty" id="loading">Loading today's stack…</p>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Picked and summarised each morning by Claude from public reporting; every story links to its sources. Impact is a judgement call, not a metric. <a href="feed.xml">RSS</a> · <button type="button" class="linkish" id="keys-btn">Keyboard shortcuts</button></p>
+  </footer>
+
+  <dialog id="keys" aria-labelledby="keys-title">
+    <h2 id="keys-title">Keyboard shortcuts</h2>
+    <dl class="keys">
+      <dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous story</dd>
+      <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open the story (marks it read)</dd>
+      <dt><kbd>x</kbd></dt><dd>Mark read / unread</dd>
+      <dt><kbd>s</kbd></dt><dd>Save / unsave</dd>
+      <dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Previous / next day</dd>
+      <dt><kbd>/</kbd></dt><dd>Search the archive</dd>
+      <dt><kbd>t</kbd></dt><dd>Light / dark theme</dd>
+      <dt><kbd>?</kbd></dt><dd>This list</dd>
+    </dl>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>
