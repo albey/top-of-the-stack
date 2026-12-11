@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "intro": "Google's Gemini agent opens to rival models from Anthropic and OpenAI, the New York Times sues Musk's AI unit over Grok, and Nvidia's late filing admits control weaknesses.",
+  "items": [
+    {
+      "title": "Google's Gemini business agent goes global and adds Claude and OpenAI models",
+      "summary": "Google began rolling out its Gemini agent for Workspace worldwide, with Anthropic's Claude Opus 5.5 and Sonnet 5.5 selectable by admins now and OpenAI models entering preview next week. It also previewed 'minis', coworker agents with their own Workspace accounts and addresses; team minis start with no access to private email or files and are off by default. Google has not published prices.",
+      "why": "A platform owner letting customers route work to rivals' models makes the model a swappable part and shifts competition to the agent layer, where Microsoft and Anthropic also sell. Watch admin uptake and pricing.",
+      "impact": 4,
+      "tags": ["product", "finance"],
+      "story": null,
+      "sources": [
+        { "name": "Axios", "url": "https://axios.com/2026/12/09/google-gemini-agent-openai-anthropic", "date": "2026-12-09" },
+        { "name": "VentureBeat", "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees", "date": "2026-12-09" },
+        { "name": "9to5Google", "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/", "date": "2026-12-09" }
+      ]
+    },
+    {
+      "title": "New York Times sues Musk's SpaceXSI over Grok training",
+      "summary": "The Times filed suit on 7 December in the Northern District of California (5:26-cv-15533) against SpaceX Super Intelligence LLC, the former xAI. It pleads copyright infringement and removal of copyright management information under the DMCA, alleging Grok was trained on millions of Times articles and can reproduce them verbatim. Some outlets report it seeks billions of dollars and destruction of Grok models; the company had not commented.",
+      "why": "It is the first major US news-publisher copyright suit against Grok and opens a second front beside the Times' case against OpenAI and Microsoft. The remedy sought, destruction of models, is the part to watch.",
+      "impact": 4,
+      "tags": ["policy"],
+      "story": { "id": "ai-copyright-litigation", "title": "AI copyright litigation" },
+      "sources": [
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit", "date": "2026-12-08" },
+        { "name": "Reuters via BusinessDay", "url": "https://www.businessday.co.za/world/americas/2026-12-08-new-york-times-sues-spacexsi-over-ai-copyright-use/", "date": "2026-12-08" }
+      ]
+    },
+    {
+      "title": "Nvidia misses 10-Q deadline, citing material weaknesses and the Huang probe",
+      "summary": "Nvidia filed a late-filing notice on 4 December for the quarter ended 25 October, saying it found material weaknesses in internal controls linked to a board investigation into CEO Jensen Huang's relationships, including with a former Megaspeed executive. It said past internal-control assessments and PwC's opinion on them should no longer be relied on, and it is reviewing certain Taiwan shipments of controlled products. Shares fell about 8%. A 10-Q for the quarter appears on EDGAR, but I could not open it to confirm the filing date or contents.",
+      "why": "Governance doubts at the world's most valuable chip supplier now overlap with the export-control cases around Megaspeed. Watch the filed 10-Q, any restatement and the DOJ and Commerce angle.",
+      "impact": 4,
+      "tags": ["finance", "policy"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "AP via NY1", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs", "date": "2026-12-04" },
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation", "date": "2026-12-04" },
+        { "name": "SEC EDGAR (Nvidia 10-Q)", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm", "date": "2026-12-09" }
+      ]
+    },
+    {
+      "title": "Google launches Nano Banana 3 with object-level editing and layered SVG output",
+      "summary": "Google released Nano Banana 3 on 8 December in the Gemini app, Search, Flow, Antigravity and the Gemini API. It lets users isolate and edit a single object, outputs layered SVGs and transparent backgrounds, and upscales from 1K or 2K native to 4K or 8K. Images carry SynthID and C2PA credentials. Per-image prices come only from third-party sites and are unverified.",
+      "why": "Editing one element without regenerating the scene is the practical gap in image models for designers; layered output moves them toward production tools. Check Google's pricing page before budgeting.",
+      "impact": 3,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "date": "2026-12-08" },
+        { "name": "9to5Google", "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/", "date": "2026-12-08" }
+      ]
+    },
+    {
+      "title": "Second Circuit revives Raw Story's DMCA claim against OpenAI",
+      "summary": "On 4 December a Second Circuit panel, reportedly 2-1, vacated the dismissal of Raw Story and AlterNet's claim that OpenAI stripped copyright management information when training ChatGPT. It held the publishers plausibly have standing and that they should have been allowed to amend. It is not a ruling on the merits, and the case returns to the district court.",
+      "why": "Standing was the main obstacle for DMCA claims over training data; this appellate opening could help similar suits, including the new Grok case.",
+      "impact": 3,
+      "tags": ["policy"],
+      "story": { "id": "ai-copyright-litigation", "title": "AI copyright litigation" },
+      "sources": [
+        { "name": "Unite.AI", "url": "https://unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed", "date": "2026-12-04" },
+        { "name": "Let's Data Science", "url": "https://letsdatascience.com/news/second-circuit-revives-raw-story-and-alternet-dmca-suit-agai-a5866e21", "date": "2026-12-04" }
+      ]
+    },
+    {
+      "title": "NPR report details how Tumbler Ridge shooter used ChatGPT and evaded a ban",
+      "summary": "An NPR report on 8 December describes how a Canadian school shooter used ChatGPT to plan an attack and avoid detection. OpenAI has said the shooter evaded its ban with a second account after the first was shut in June 2025. British Columbia has sued OpenAI and Altman, alleging aiding and abetting; OpenAI has moved to dismiss related California suits. I could not verify a reported new three-level safeguard system.",
+      "why": "Liability for chatbot misuse and duty-to-report rules are being tested in court, which will shape how labs handle flagged accounts.",
+      "impact": 3,
+      "tags": ["safety", "policy"],
+      "story": null,
+      "sources": [
+        { "name": "NPR via KJZZ", "url": "https://www.kjzz.org/npr-top-stories/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection", "date": "2026-12-08" },
+        { "name": "CTV News", "url": "https://ctvnews.ca/vancouver/article/report-on-tumbler-ridge-shooters-chatgpt-conversations-shocks-bc-attorney-general/", "date": "2026-12-08" }
+      ]
+    }
+  ]
+}
