@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-12",
+  "intro": "Nscale pauses work on Anthropic's $45bn West Virginia data centre over financing, Broadcom lifts its AI chip outlook, and Nvidia plans to keep ownership of chips sent to regional clouds.",
+  "items": [
+    {
+      "title": "Nscale pauses work on Anthropic's West Virginia data centre while it seeks financing",
+      "summary": "Nscale said on 9 December it is pausing construction at its Monarch campus in Mason County, West Virginia, which underpins a $45bn deal with Anthropic. It expects financing to close in the first quarter of 2027; reports say it needs about $30bn more and has waited on an Nvidia credit guarantee for a bridge loan. It also dropped its $1.65bn Anyscale acquisition. Anthropic can reportedly walk away if the compute is not delivered on time.",
+      "why": "It is a concrete sign that debt-funded compute buildouts depend on vendor-backed credit, and it puts a gap in Anthropic's capacity plans. Watch whether Nvidia's guarantee arrives and whether Anthropic exercises its exit.",
+      "impact": 4,
+      "tags": ["finance", "hardtech"],
+      "story": { "id": "ai-compute-financing", "title": "Financing the AI compute buildout" },
+      "sources": [
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/", "date": "2026-12-10" },
+        { "name": "ITV News", "url": "https://www.itv.com/news/2026-12-10/nscale-puts-anthropic-data-centre-project-on-hold-amid-financing-set-back", "date": "2026-12-10" },
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "Broadcom's AI chip revenue hits $22.3bn and it raises its fiscal 2027 AI outlook to $125bn",
+      "summary": "For the quarter ended 1 November, reported on 9 December, Broadcom posted revenue of about $35.4bn, up 97%, with AI semiconductor revenue of $22.3bn. It guided to about $38.7bn revenue and $26.0bn of AI revenue next quarter, and raised its fiscal 2027 AI revenue outlook to $125bn from $115bn. Gross margin fell to 73% as AI mix rose. Several figures come from secondary summaries of the release and call.",
+      "why": "Custom accelerators are growing alongside Nvidia's GPUs, and a raised outlook suggests hyperscaler spending is not slowing. Falling margins are the cost to watch.",
+      "impact": 4,
+      "tags": ["finance", "hardtech"],
+      "story": null,
+      "sources": [
+        { "name": "Constellation Research", "url": "https://www.constellationr.com/insights/news/broadcom-q4-shines-chip-revenue-surges-254", "date": "2026-12-09" },
+        { "name": "StockAnalysis", "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/", "date": "2026-12-09" },
+        { "name": "Broadcom 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm", "date": "2026-12-09" }
+      ]
+    },
+    {
+      "title": "Nvidia to keep ownership of Vera Rubin systems sent to regional cloud providers",
+      "summary": "In prepared remarks for Senate testimony, Jensen Huang said Nvidia will offer Vera Rubin to regional cloud providers only under a model where Nvidia retains ownership, to stop diversion to China. Non-US neocloud customers will have to run Nvidia's Fleet Intelligence tool, which verifies chip identity and location for Commerce Department audits, and Nvidia is hiring a chief compliance officer. Nvidia has not said which providers are covered or what happens if one refuses.",
+      "why": "It shifts export-control enforcement onto the vendor's own balance sheet and software, a notable change after the Megaspeed indictment. Watch how neoclouds and Commerce respond.",
+      "impact": 3,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/", "date": "2026-12-03" },
+        { "name": "Siasat", "url": "https://www.siasat.com/nvidia-tightens-checks-on-overseas-ai-chips-3590682/amp/", "date": "2026-12-03" }
+      ]
+    },
+    {
+      "title": "OpenAI publishes per-query energy, water and emissions figures for ChatGPT and Codex",
+      "summary": "OpenAI says a median query uses about 0.33 Wh, with a 2.9 Wh average pulled up by heavy workloads, and about 0.15 g CO2e at the median. Including water used to generate the electricity, the US median is about 0.91 mL; direct on-site water is about 0.002 mL. The data are from July 2026, sample 0.1% of queries, cover just over a quarter of inference capacity and exclude API traffic and hardware manufacture. Average electricity per query fell 27% from March to July. Figures come from secondary coverage; I did not open the full report.",
+      "why": "It is the most detailed disclosure from a frontier lab, but accounting choices make comparison with Google's figures unreliable. Totals, which OpenAI has not released, are what matter for grid planning.",
+      "impact": 3,
+      "tags": ["hardtech", "humanistic"],
+      "story": null,
+      "sources": [
+        { "name": "OpenAI", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/", "date": "2026-12-09" },
+        { "name": "Anadolu Agency", "url": "https://aa.com.tr/en/science-technology/openai-says-typical-chatgpt-query-consumes-less-than-1-milliliter-of-water/4154400", "date": "2026-12-10" },
+        { "name": "Watershed", "url": "https://watershed.com/blog/openai-emissions", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "Rapidus unveils an AI digital-twin fab platform days after delaying 2nm chips",
+      "summary": "At Semicon Japan, Rapidus launched Rapidus DREAM, an AI and digital-twin platform for its Hokkaido fab that tunes 2nm process recipes in software before they touch a wafer. Nikkei reports Nvidia is involved, though Rapidus's own release does not name it. On 3 December Rapidus had put full-scale mass production of high-performance 2nm AI chips back to fiscal 2028. It has not said when customers can use the platform.",
+      "why": "A virtual fab cannot fix a process that does not yet yield, so Japan's bid to rival TSMC still hinges on 2nm results. Watch for SRAM yield data and customer commitments.",
+      "impact": 3,
+      "tags": ["hardtech"],
+      "story": null,
+      "sources": [
+        { "name": "HWBusters", "url": "https://hwbusters.com/news/rapidus-is-building-a-digital-twin-of-its-2nm-fab-with-nvidia-betting-on-speed-over-volume/", "date": "2026-12-09" },
+        { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/rapidus-nvidia-digital-twin-challenge-tsmc/", "date": "2026-12-09" },
+        { "name": "AI Weekly (summarising Nikkei)", "url": "https://aiweekly.co/alerts/rapidus-taps-nvidia-for-ai-virtual-fab-after-2nm-delay", "date": "2026-12-09" }
+      ]
+    },
+    {
+      "title": "Anthropic launches Explore in beta for sharing and reusing Claude artifacts",
+      "summary": "Explore, released on 9 December on web and desktop, lets Team and Enterprise users find artifacts coworkers built with Claude and fork them into private editable copies. It is on by default for Team, off by default for Enterprise, and not on mobile. Anthropic says it shows users only artifacts they could already open. A separate curated public gallery is unavailable in the EU and UK, per one report.",
+      "why": "It turns one-off Claude-built apps into shared internal tooling, pushing Claude further into the workplace. Watch Enterprise admin uptake.",
+      "impact": 2,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Claude changelog", "url": "https://claude.com/changelog/explore-is-now-in-beta", "date": "2026-12-09" },
+        { "name": "9to5Mac", "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/", "date": "2026-12-09" }
+      ]
+    },
+    {
+      "title": "Midjourney makes V9 its default model with live previews, thinking mode and 4K upscaling",
+      "summary": "Several outlets report V9 became the default for all Midjourney users on 9 December, with live image previews while typing, a thinking mode, a 4K upscaler and longer prompts. V8.2 stays selectable and there is no official API. Pricing is unconfirmed. I could not open Midjourney's own update page, so details are from secondary reports.",
+      "why": "Image models are competing on editing workflow rather than raw quality, alongside Google's Nano Banana 3. Watch for an API and confirmed pricing.",
+      "impact": 2,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "AlphaSignal", "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode", "date": "2026-12-09" },
+        { "name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-midjourney-ships-v9-halving-its-model-cycle-to-183-days/", "date": "2026-12-09" }
+      ]
+    }
+  ]
+}
