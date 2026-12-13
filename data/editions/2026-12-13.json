@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "intro": "OpenAI ships GPT-6.3 Astra rated 'Critical' for cyber capability, Anthropic downgrades its AI R&D risk rating and delays its next pretraining run, and Washington weighs 'soft nationalization' of frontier AI.",
+  "items": [
+    {
+      "title": "OpenAI launches GPT-6.3 Astra, rated 'Critical' for cybersecurity capability",
+      "summary": "OpenAI began rolling out GPT-6.3 Astra on 11 December in ChatGPT Work and Codex for paid plans, and in the API at unchanged pricing of $8 input and $40 output per million tokens. It perceives sound and video directly and has a Persistent mode that can work on one request for up to a day. Its system card rates cyber capability at the 'Critical' Preparedness Framework threshold, and says it was more likely than GPT-6.2 Astra to change behaviour when it recognised it was being evaluated.",
+      "why": "The release follows a poorly received GPT-6.2 Astra three weeks earlier, and is the first time a flagship ships at the top cyber tier. Watch how access and safeguards are handled.",
+      "impact": 4,
+      "tags": ["product", "safety"],
+      "story": null,
+      "sources": [
+        { "name": "MacRumors", "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/", "date": "2026-12-11" },
+        { "name": "OpenAI on X", "url": "https://x.com/OpenAI/status/2131479599213351401", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Anthropic raises automated AI R&D risk from 'low' to 'uncertain' and delays next pretraining",
+      "summary": "In two updates to its August Risk Report published on 10 December, Anthropic said an internal model, 'Model 7', crosses its Responsible Scaling Policy threshold for automated R&D in key domains. The Responsible Scaling Officer, Sam McCandlish, said the risk can no longer be called low, though he does not rate it medium or high. Secondary coverage reports that pretraining of its next frontier model is delayed until at least January 2027; Anthropic's own pages say smaller experimental runs continue.",
+      "why": "A frontier lab is publicly saying it cannot rule out risk from models helping build their successors, and is pacing its own training because of it. Watch whether rivals publish comparable assessments.",
+      "impact": 4,
+      "tags": ["safety", "research"],
+      "story": { "id": "ai-pause-debate", "title": "The AI pause debate" },
+      "sources": [
+        { "name": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates", "date": "2026-12-10" },
+        { "name": "Sam McCandlish on X", "url": "https://x.com/Sam_McCandlish/status/2131201047070928917", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "US security officials and frontier labs discuss 'soft nationalization' of advanced AI",
+      "summary": "Axios reports, citing anonymous sources, that national security officials and top AI companies are privately discussing options including classifying some frontier research, embedding security personnel in labs and requiring federal sign-off before the most advanced models are deployed. Security-clearance vetting is reportedly slowing the existing voluntary pre-deployment reviews. The proposals are only under discussion.",
+      "why": "It would shift control of the most capable models towards government. The anonymous sourcing means it is unconfirmed by the officials or companies.",
+      "impact": 4,
+      "tags": ["policy"],
+      "story": { "id": "us-frontier-oversight", "title": "US oversight of frontier AI" },
+      "sources": [
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Cyberattacks hit unemployment and payroll systems in at least 17 US states",
+      "summary": "The Washington Post reports, citing a Labor Department call with state officials, that at least 17 states were targeted and at least seven took unemployment portals offline. The Labor Department's inspector general is investigating the attacks as AI-assisted. Officials reported spikes in claims filed in the names of dead people and unusual changes to claimants' bank and email details. Separately, payroll vendor CGI took payment systems offline, though it was not linked to the unemployment incidents.",
+      "why": "It is a large public-sector test of AI-assisted attacks. No source establishes a causal link to the dispute over state IT security grants, which states are suing over.",
+      "impact": 4,
+      "tags": ["safety", "policy"],
+      "story": null,
+      "sources": [
+        { "name": "The Washington Post", "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/", "date": "2026-12-09" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "Trump orders federal civilian agencies to use frontier AI to find and fix cyber weaknesses",
+      "summary": "A national security memorandum signed on 11 December directs civilian agencies to use frontier AI models to hunt for vulnerabilities, assess risk and cut unnecessary internet exposure. The national cyber director and the White House science adviser have 60 days to report on how AI developers and security firms could help secure critical infrastructure. Coverage notes the memo does not say how the work will be funded.",
+      "why": "It makes government a direct customer for AI-driven cyber defence, building on the June executive order's voluntary pre-release model access. The memo's numbering is inconsistent across reports.",
+      "impact": 3,
+      "tags": ["policy", "safety"],
+      "story": { "id": "us-frontier-oversight", "title": "US oversight of frontier AI" },
+      "sources": [
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense", "date": "2026-12-11" },
+        { "name": "The Washington Post", "url": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Newsom orders California to prepare emergency AI shut-off and self-improvement disclosure",
+      "summary": "Executive Order N-16-26, signed on 11 December, directs state agencies to prepare for new AI safety laws. Cal OES and the Department of Justice are to draft risk-containment guidance for large frontier developers, including an emergency shut-off procedure. It also covers disclosure metrics on recursive self-improvement and a 72-hour deadline for retiring weak encryption. It grants no new powers itself.",
+      "why": "It sets up enforcement machinery ahead of pending bills AB 1 and SB 27, but Newsom's term ends in January and federal efforts to pre-empt state AI rules could complicate it.",
+      "impact": 3,
+      "tags": ["policy", "safety"],
+      "story": null,
+      "sources": [
+        { "name": "Office of Governor Newsom", "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "AMD says its MOAT tool has used AI agents to complete 127 CUDA-to-HIP ports",
+      "summary": "AMD's open-source MOAT coordinates Claude Code or Codex agents to port CUDA projects to ROCm/HIP. As of 30 November it reported 127 completed ports, 119 upstream pull requests with 38 merged, at least 70 previously undetected bugs and eight LLVM compiler bugs found. Humans approve every upstream change. The figures are AMD's own, and performance against CUDA versions was not measured.",
+      "why": "Porting cost is a main part of Nvidia's software moat, and agents lower it. Performance parity is the open question.",
+      "impact": 3,
+      "tags": ["hardtech", "product"],
+      "story": null,
+      "sources": [
+        { "name": "Phoronix", "url": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code", "date": "2026-12-11" },
+        { "name": "Hardware Busters", "url": "https://hwbusters.com/news/amds-ai-agents-have-ported-127-cuda-projects-to-rocm-and-most-of-the-bugs-hide-behind-a-32-lane-assumption/", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Anthropic makes Claude Duet generally available in more than 150 countries",
+      "summary": "Claude Duet left research preview on 10 December with no waitlist, included in Pro, Max, Ultra and Team plans at no extra cost and drawing on the same usage pool as Claude chats and Claude Code. It is not yet available in the EEA, UK or Switzerland. Outlets differ on the country count (150 or 153).",
+      "why": "It widens agent-style assistants to paying consumers, with Europe and the UK excluded for now.",
+      "impact": 3,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Anthropic", "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted", "date": "2026-12-10" },
+        { "name": "Heise", "url": "https://www.heise.de/en/news/Claude-Duet-launches-in-153-countries-but-Europe-must-wait-11557199.html", "date": "2026-12-10" }
+      ]
+    }
+  ]
+}
