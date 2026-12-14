@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "intro": "Tech stocks slide on AI financing worries, Microsoft's Brad Smith urges the incoming Congress to pass frontier-AI safety law, and pressure on Nvidia's board over Jensen Huang's reinstatement grows.",
+  "items": [
+    {
+      "title": "Stocks tumble globally as investors question the payback on AI spending",
+      "summary": "The Dow and Nasdaq each fell more than 3% on Thursday, according to NPR, and Asian markets followed, with South Korea's KOSPI and Japan's Nikkei down about 3% and Taiwan nearly 4%. Reuters attributed the move to worries over AI financing and rate expectations, with markets pricing a 76% chance of another Fed hike in January.",
+      "why": "The debate has shifted from valuations to whether debt-funded data-centre spending can be serviced, which bears directly on projects such as the paused Nscale build. Watch neocloud credit and the January Fed meeting.",
+      "impact": 4,
+      "tags": ["finance", "hardtech"],
+      "story": { "id": "ai-compute-financing", "title": "Financing the AI compute buildout" },
+      "sources": [
+        { "name": "NPR", "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai", "date": "2026-12-11" },
+        { "name": "Reuters (via Investing.com)", "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Microsoft's Brad Smith urges incoming Congress to speed up AI safety legislation",
+      "summary": "Smith told Fox News's The Sunday Briefing that Washington, and especially the new Congress sworn in on 3 January, should 'go faster'. Microsoft has asked for AI safety law in the first half of 2027, including a power for federal officials to block release of advanced models judged too dangerous. He pointed to AI-enabled attacks that took state unemployment portals offline.",
+      "why": "A leading AI vendor is now asking for FDA-style pre-release authority, which strengthens the case for the oversight ideas already circulating in Washington. Watch whether other labs back it.",
+      "impact": 4,
+      "tags": ["policy", "safety"],
+      "story": { "id": "us-frontier-oversight", "title": "US oversight of frontier AI" },
+      "sources": [
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules", "date": "2026-12-13" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html", "date": "2026-12-14" }
+      ]
+    },
+    {
+      "title": "Rep. Waters asks SEC to investigate Nvidia's reinstatement of Jensen Huang",
+      "summary": "Maxine Waters's letter of 11 December asks the SEC to examine the board's 23 November decision to reinstate Huang while an independent probe continues, including the White House's role and possible insider trading, and seeks a reply by 23 December. An investor has separately sued the directors in Delaware, alleging that at least half lack independence from Huang. The board's probe names Huang and former sales chief Jay Puri as subjects.",
+      "why": "Governance at the world's most valuable AI chip supplier is now a legal and congressional matter, which could affect its China export compliance and its leadership. Watch the 23 December deadline and any subpoenas to directors.",
+      "impact": 3,
+      "tags": ["policy", "finance"],
+      "story": { "id": "nvidia-huang-probe", "title": "Nvidia's board probe of Jensen Huang" },
+      "sources": [
+        { "name": "NPR", "url": "https://npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo", "date": "2026-12-11" },
+        { "name": "Unite.AI", "url": "https://unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang", "date": "2026-12-11" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations", "date": "2026-12-04" }
+      ]
+    },
+    {
+      "title": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on entry-level work",
+      "summary": "Executives have discussed trimming annual junior investment-banking recruitment by at least 10%, including fewer lateral hires and a smaller 2028 summer intern class, according to Bloomberg's original report as relayed by other outlets. No decision has been made and Goldman has not confirmed cuts. Vendor Rogo says its agents do some analyst tasks in minutes for a few dollars; that is the vendor's own claim.",
+      "why": "Entry-level finance roles are the clearest early test of AI substitution in white-collar work, though higher interest rates also affect hiring and the effect is hard to separate. Watch whether other banks follow.",
+      "impact": 3,
+      "tags": ["humanistic", "finance"],
+      "story": null,
+      "sources": [
+        { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html", "date": "2026-12-11" },
+        { "name": "Tech Startups", "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "OpenAI says GPT-6.2 Astra matched experts on cryo-EM protein reconstructions",
+      "summary": "In OpenAI's own results, Astra's corrected half-map resolutions on three standard specimens were 1.50, 1.76 and 2.03 angstroms, each within 0.1 angstrom of expert-deposited values. Without specialist tools it needed about half the time of runs that had RELION installed, and its models matched expert backbones in over 80% of evaluated complexes. The benchmark, CryoAnalysisBench, is OpenAI's own and has not been independently checked.",
+      "why": "If it holds up, a general model writing its own analysis code could cut routine structural-biology work, but OpenAI concedes harder complexes can still derail it. Watch for independent replication. (Announced 10 December; included as the strongest research item of a thin day.)",
+      "impact": 3,
+      "tags": ["research", "product"],
+      "story": null,
+      "sources": [
+        { "name": "OpenAI", "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "Anthropic's Daniela Amodei reaffirms support for US chip export controls despite Nvidia stake",
+      "summary": "In an interview with The Atlantic on 12 December, as reported by secondary outlets, she said 'we think export controls are a good policy' and that Anthropic's view on China has not changed. Reports say Nvidia bought $10bn of Anthropic shares in a private placement tied to its IPO. She declined to comment on whether Huang should remain Nvidia's CEO.",
+      "why": "It sets Anthropic against Nvidia's lobbying line on China while the two are commercial partners, as the export debate heats up in Congress. We did not see the original interview; the quotes are as reported.",
+      "impact": 2,
+      "tags": ["policy", "finance"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast", "date": "2026-12-12" },
+        { "name": "Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/12/anthropic-backs-tighter-chip-export-limits-china", "date": "2026-12-12" }
+      ]
+    }
+  ]
+}
