@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "intro": "Anthropic's first IPO lock-up expires, the G20 meets in Miami with the US pushing a light-touch line on AI rules, and South Korea launches a free public AI service.",
+  "items": [
+    {
+      "title": "Up to 303 million Anthropic shares become sellable as first IPO lock-up expires",
+      "summary": "The first lock-up release under Anthropic's IPO prospectus opens at 6am ET on 15 December: up to 303 million shares (174 million Class A, 129 million Class N), about 27% of the 1.127 billion sold in the IPO. Three further releases follow on 5 January, 19 January and 2 February, and the largest comes two trading days after the first annual results. Dollar values vary by outlet ($26.9bn to about $32bn), and these figures come from secondary reports citing the prospectus.",
+      "why": "Insider selling will test demand for the first listed frontier lab at a time when AI financing is already under scrutiny. Watch trading volume today and the January tranches.",
+      "impact": 4,
+      "tags": ["finance"],
+      "story": { "id": "anthropic-ipo", "title": "Anthropic's IPO and lock-ups" },
+      "sources": [
+        { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/", "date": "2026-12-15" },
+        { "name": "The Wealth Advisor", "url": "https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out", "date": "2026-12-15" },
+        { "name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-up-to-303m-anthropic-shares-unlock-15-dec-worth-26-9b/", "date": "2026-12-15" }
+      ]
+    },
+    {
+      "title": "G20 leaders meet in Miami with the US pushing a hands-off line on AI governance",
+      "summary": "The summit runs 14 to 15 December. The US wants no new AI regulators; G20 members had earlier endorsed non-binding US principles favouring sector-specific rules, due for formal adoption by leaders. Canada's Mark Carney is proposing an International Council on Technological Stability, and Trump and Xi are expected to meet. No final communiqué had been reported when this edition was compiled.",
+      "why": "The outcome will show whether any multilateral AI safety body is possible while Washington opposes one. Watch the communiqué wording and any US-China AI incident channel.",
+      "impact": 3,
+      "tags": ["policy"],
+      "story": null,
+      "sources": [
+        { "name": "Global News", "url": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/", "date": "2026-12-14" },
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/us-g20-hands-off-ai-regulation", "date": "2026-12-14" },
+        { "name": "CGTN", "url": "https://news.cgtn.com/news/2026-12-10/Global-AI-governance-A-key-test-for-the-G20-in-Miami--1SL4CTKghMs/p.html", "date": "2026-12-10" }
+      ]
+    },
+    {
+      "title": "South Korea to launch its free 'AI for All' public service on 15 December",
+      "summary": "Science and ICT Minister Bae Kyung-hoon said on 2 December that the government-led service would start on 15 December, per Reuters. It is built on consortia led by SK Telecom, KT and Kakao, with at least 50% of the models in each service developed in South Korea and access to 512 government-owned Nvidia B200 GPUs. Korail's KTX ticket booking is expected to be among the first integrated services. Whether the launch went ahead today was not confirmed.",
+      "why": "It is one of the first national attempts to give a whole population free access to AI built on domestic models, which other governments will watch for cost and privacy outcomes.",
+      "impact": 3,
+      "tags": ["policy", "humanistic"],
+      "story": null,
+      "sources": [
+        { "name": "Reuters (via The Star)", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-", "date": "2026-12-02" },
+        { "name": "The Korea Times", "url": "https://www.koreatimes.co.kr/southkorea/politics/20260904/korea-to-provide-free-ai-agents-for-all-citizens-through-messenger-texts", "date": "2026-09-04" }
+      ]
+    },
+    {
+      "title": "Google reportedly pauses work with $20bn AI data supplier Mercor",
+      "summary": "Forbes reported on 11 December, citing two people familiar, that Google has suspended work with Mercor, one of its largest customers. The pause follows a public dispute over Mercor's work with Chinese AI labs; The Economist reported on 10 December that Mercor is winding that business down, and CEO Brendan Foody says China is under 1% of revenue. A source told Forbes the pause is unrelated. Google declined to comment and we did not see the Forbes piece itself, so this is secondary reporting.",
+      "why": "Mercor sits in the data supply chain for several frontier labs, so a loss of a top customer, and questions over where lab-specific data ends up, matter for data-vendor vetting.",
+      "impact": 3,
+      "tags": ["finance", "policy"],
+      "story": null,
+      "sources": [
+        { "name": "Unite.AI", "url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/", "date": "2026-12-11" },
+        { "name": "AI Weekly", "url": "https://aiweekly.co/alerts/google-pauses-work-with-20b-ai-data-labeler-mercor-after-public-fight-over", "date": "2026-12-11" }
+      ]
+    },
+    {
+      "title": "Google's Nano Banana 3 splits images into editable layers",
+      "summary": "Google DeepMind released Nano Banana 3 on 8 December. It can separate a flat image into background, object and text layers, fill in occluded areas, and output PNGs with transparent backgrounds. It is rolling out in the Gemini app, Search, AI Studio and the paid Gemini API, and images carry SynthID and C2PA credentials. A reported precise-edit benchmark score (0.824) is unverified.",
+      "why": "Layer-aware editing moves image models toward design-tool workflows, which matters for designers and for Adobe-style incumbents.",
+      "impact": 2,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "date": "2026-12-08" },
+        { "name": "PetaPixel", "url": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/", "date": "2026-12-09" }
+      ]
+    }
+  ]
+}
