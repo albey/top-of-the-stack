@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-17",
+  "intro": "Four US states sue the frontier labs to halt high-risk AI, Google pays a record $1bn over Gemini and children, and Samsung lifts its Texas chip bet to as much as $133bn.",
+  "items": [
+    {
+      "title": "Four US states sue OpenAI, Anthropic, Google and others to halt high-risk frontier AI",
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed suit in federal court in Rhode Island on 16 December, with a motion for an expedited preliminary injunction. They allege public nuisance, negligence and COPPA violations and ask for independent safety oversight and a halt to training and release of high-risk models. They are not seeking damages; secondary reports list the defendants as OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese labs, which we could not check against the complaint.",
+      "why": "It is the first state-led attempt to use the courts, not legislation, to restrain frontier training, and it lands as Congress stays stalled. Watch the injunction ruling and whether the court accepts jurisdiction over the Chinese defendants.",
+      "impact": 5,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "story": {
+        "id": "us-frontier-oversight",
+        "title": "US oversight of frontier AI"
+      },
+      "sources": [
+        {
+          "name": "Rhode Island Attorney General",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/four-states-seek-court-injunction-halt-high-risk-ai-development/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Google to pay a record $1bn to settle FTC claims over Gemini for children",
+      "summary": "The FTC says Google turned Gemini on by default for children under 13 and misled parents about their control, in violation of COPPA and the FTC Act. Under the proposed order Google must offer a Search without Gemini-powered chat features, give parents an off switch for the Gemini chatbot and delete children's data collected through it. The order still needs court approval; the previous COPPA record was TikTok's $400m in August, per press reports.",
+      "why": "The largest children's-privacy penalty yet sets a price and a template for consumer AI products aimed at minors. Expect other chatbot makers to face the same default-settings question.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "product"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Samsung lifts Texas chip investment to up to $133bn with three more 2nm fabs",
+      "summary": "Samsung said on 16 December it will raise its Texas investment from more than $37bn to as much as $133bn. About $75bn of the extra roughly $96bn funds three further Taylor fabs for 2nm-and-below logic and HBM base dies. The figure is a ceiling and no production dates were given for the new fabs.",
+      "why": "It is a large bet on US-based advanced logic and HBM supply, the bottleneck for AI accelerators, though Samsung held only 5.4% of foundry revenue against TSMC's 74% in Q3 (TrendForce, via Korea Herald).",
+      "impact": 4,
+      "tags": [
+        "hardtech",
+        "finance"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10972847",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic in talks for about $17bn of financing to buy Nvidia chips",
+      "summary": "Reuters, citing a single source, reports Anthropic is talking to Blackstone, Apollo and Goldman Sachs about roughly $17bn to buy Nvidia chips, under Nvidia's $500bn financing platform. The deal may not close until the new year. Anthropic declined to comment and the figure is unconfirmed.",
+      "why": "Debt-funded chip purchases tied to the supplier's own financing platform feed the 'circular financing' worry that hit markets this week. Watch for terms and any confirmation.",
+      "impact": 4,
+      "tags": [
+        "finance",
+        "hardtech"
+      ],
+      "story": {
+        "id": "ai-compute-financing",
+        "title": "Financing the AI compute buildout"
+      },
+      "sources": [
+        {
+          "name": "Reuters (via MarketScreener)",
+          "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind launches Gemini Titanium, a gated cybersecurity model",
+      "summary": "DeepMind describes Gemini Titanium as a frontier model built to outpace automated attacks, available only to vetted security partners and critical-infrastructure customers via a new Beacon tier. Secondary reports say Google found 100+ zero-days in testing, including 140 Chromium flaws, and price it at $6 and $30 per million input and output tokens; these figures are company-reported and not independently verified.",
+      "why": "A second major lab is restricting a cyber-capable model to vetted users, following OpenAI's 'Critical' rating for GPT-6.3 Astra. Defenders gain access first; watch how the gate holds.",
+      "impact": 4,
+      "tags": [
+        "product",
+        "safety"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Google DeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Jeffries releases House Democrats' 'AI Bill of Rights' framework",
+      "summary": "The House Democratic Commission on AI and the Innovation Economy published a ten-pillar framework covering safety, civil rights, workers, data centres and cybersecurity. Coverage says it calls for government review of advanced models before release, independent testing and audits, and ending data-centre tax breaks. It is a set of principles, not a bill; Jeffries says the House will vote on a resolution adopting it early in the new Congress.",
+      "why": "It previews the Democratic agenda from 3 January and sets up a contrast with the administration's light-touch line. Concrete legislation is still to come.",
+      "impact": 3,
+      "tags": [
+        "policy"
+      ],
+      "story": {
+        "id": "us-frontier-oversight",
+        "title": "US oversight of frontier AI"
+      },
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's Economic Index finds no clear AI effect on unemployment or pay so far",
+      "summary": "The December report, 'Undercurrents', says gaps in unemployment and pay between more and less AI-exposed jobs have been stable since the pandemic. Labour productivity in above-average-exposure industries rose more than 20% from just before ChatGPT's launch to Q2 2026, against 3% elsewhere. Anthropic calls the findings descriptive, not causal, and notes weaker outcomes for some young graduates.",
+      "why": "A lab's own data finds productivity gains but no aggregate job losses yet, which complicates the narrative after November's AI-attributed layoffs. Entry-level roles remain the place to watch.",
+      "impact": 3,
+      "tags": [
+        "humanistic",
+        "research"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI posts claimed AI-generated proof of Beal's conjecture; experts have not verified it",
+      "summary": "OpenAI added four manuscripts to its public openai/math GitHub repository, led by a 45-page paper on Beal's conjecture, an open problem since 1993, with an accompanying Lean formalisation. The README credits an unnamed internal model. No mathematician has publicly confirmed the proof and it has had no peer review; reports differ on the posting date (14 or 15 December).",
+      "why": "If it holds, it extends the run of AI mathematics results from earlier this month. Until outside review, treat it as a claim.",
+      "impact": 3,
+      "tags": [
+        "research"
+      ],
+      "story": {
+        "id": "ai-maths",
+        "title": "AI does mathematics"
+      },
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-posts-claimed-proof-of-beals-conjecture-to-github",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Replit acquires open-source coding agent Cline",
+      "summary": "Replit announced the deal, its fourth and largest acquisition, on 16 December. Cline's team joins Replit and the tool stays open source under Apache 2.0; Replit cites over 15 million downloads and 100,000 daily users. The price was not disclosed, though The Information reportedly put it near Cline's $110m valuation, paid in stock. Cline credits and ClinePass end on 15 January 2027.",
+      "why": "Consolidation among independent coding agents continues. Cline users on paid credits need to migrate by mid-January.",
+      "impact": 2,
+      "tags": [
+        "finance",
+        "product"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "AI.info",
+          "url": "https://ai.info/news/replit-acquires-open-source-coding-agent",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Google launches Lyria 4 music model with section editing and stem control",
+      "summary": "Lyria 4 began rolling out on 15 December in Flow Music, the Gemini API and AI Studio, with an early preview in the Gemini app for Ultra subscribers. It generates and edits tracks of up to five minutes at 48 kHz, lets users rework sections, genres or stems from their own recordings, and watermarks output with SynthID. Pricing reports differ on whether $0.10 is per request or per song.",
+      "why": "Editable, controllable generation moves AI music from one-shot output toward studio workflow, just as platforms tighten payouts on fully AI-made tracks.",
+      "impact": 2,
+      "tags": [
+        "product",
+        "humanistic"
+      ],
+      "story": {
+        "id": "ai-music",
+        "title": "AI music and streaming payouts"
+      },
+      "sources": [
+        {
+          "name": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
