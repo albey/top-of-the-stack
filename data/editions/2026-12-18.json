@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "intro": "Lutnick faces a combative Senate hearing on Nvidia chips reaching China, Anthropic opens a catalogue of AI-found biology leads with up to $100m in grants, and Micron reports record AI-driven revenue.",
+  "items": [
+    {
+      "title": "Lutnick tells senators Megaspeed smuggled Nvidia chips and expects an indictment",
+      "summary": "Commerce Secretary Howard Lutnick testified to the Senate Banking Committee on 17 December. He said Singapore-based Megaspeed did divert Nvidia chips to China, that he expects a DOJ indictment of a Megaspeed executive, and that he did not believe Jensen Huang knew. He also said Commerce is working on a rule requiring chipmakers to use software that disables chips taken to China.",
+      "why": "The hearing moves the chip-diversion case from allegation towards enforcement and puts a possible location-lock requirement for AI chips on the table. Watch for the indictment and the draft rule.",
+      "impact": 4,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "NPR", "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia", "date": "2026-12-17" },
+        { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china", "date": "2026-12-17" }
+      ]
+    },
+    {
+      "title": "Anthropic publishes 270 AI-generated biology conjectures and offers up to $100m in grants",
+      "summary": "Anthropic released Claude Conjectures, an open catalogue of 270 candidate discoveries narrowed from tens of thousands that Claude agents produced. It says they are unproven and some will be false, and that its own wet lab has early evidence for four. Accepted projects get $120,000 in cash plus $100,000 in Claude credits, up to $100m in total.",
+      "why": "It is a large, public test of whether AI agents can generate lab-testable science. The results of outside labs' tests will show how many of the conjectures hold up.",
+      "impact": 4,
+      "tags": ["research", "humanistic"],
+      "story": null,
+      "sources": [
+        { "name": "Anthropic", "url": "https://www.anthropic.com/conjectures", "date": "2026-12-17" },
+        { "name": "Nature", "url": "https://www.nature.com/articles/d41586-026-04156-y", "date": "2026-12-17" },
+        { "name": "R&D World", "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/", "date": "2026-12-17" }
+      ]
+    },
+    {
+      "title": "Allstate says suspected AI-driven cyberattacks caused its weeks-long outage",
+      "summary": "In an SEC filing on 15 December, Allstate said it spotted suspicious activity on 18 November and took applications offline, disrupting customer service, agent support and new sales. Claims handling continued on backup plans. It says the attacks were suspected to be AI-driven, has not said whether customer data was accessed, and does not expect the incident to be financially material.",
+      "why": "It is a rare corporate attribution of a major outage to AI-driven attacks. Note the attribution is the company's own and the investigation is ongoing.",
+      "impact": 4,
+      "tags": ["safety"],
+      "story": null,
+      "sources": [
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month", "date": "2026-12-15" },
+        { "name": "Help Net Security", "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/", "date": "2026-12-16" }
+      ]
+    },
+    {
+      "title": "Micron reports quarterly revenue of $63.6bn and guides to about $68bn",
+      "summary": "Micron's 8-K for fiscal Q1 2027 gives revenue of $63.61bn, against $13.64bn a year earlier, and a $36bn increase to its buyback authorisation. Invezz reports guidance of about $68bn, with shares falling despite the beat. Investors are asking whether the memory-price surge is nearing its peak.",
+      "why": "Memory is a bottleneck for AI hardware, so Micron's guidance is a read on how long shortages and high prices last. The share fall shows the market is pricing a peak.",
+      "impact": 4,
+      "tags": ["finance", "hardtech"],
+      "story": null,
+      "sources": [
+        { "name": "Micron (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm", "date": "2026-12-17" },
+        { "name": "Invezz", "url": "https://invezz.com/news/2026/12/17/micron-stock-falls-despite-strong-earnings-68b-revenue-outlook-and-buyback/", "date": "2026-12-17" }
+      ]
+    },
+    {
+      "title": "Nvidia halts China shipments of several AI chips that comply with US export rules",
+      "summary": "Reuters, citing sources, reports Nvidia told Chinese customers it is suspending shipments of several export-compliant chips, reportedly including the L20 and RTX Pro 6000D (outlets differ on model names). The pause follows congressional scrutiny of chip diversion to China. It is based on anonymous sources and Nvidia has not been quoted in the coverage seen.",
+      "why": "Even legal sales to China are now politically costly for Nvidia. It is a sign of how far the diversion probe has reached into its China business.",
+      "impact": 3,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "CNBC (Reuters)", "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html", "date": "2026-12-15" },
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/", "date": "2026-12-15" }
+      ]
+    },
+    {
+      "title": "OpenAI launches Skydive, a voice agent that controls a Mac with a live view of the screen",
+      "summary": "Launched on 14 December in the ChatGPT desktop app, Skydive uses a live video feed rather than screenshots and runs on GPT-6.1 Terra. OpenAI says responses are 17x faster on its Default tier and 26x faster on Fastest than its earlier computer-use feature. It needs macOS 26 or later, and users can stop it by moving the mouse or double-tapping Escape.",
+      "why": "Near-real-time computer control makes desktop agents practical. Admins and privacy teams should note that OpenAI's launch materials leave questions on data handling and memory unanswered.",
+      "impact": 3,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "9to5Mac", "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/", "date": "2026-12-14" },
+        { "name": "VentureBeat", "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime", "date": "2026-12-14" }
+      ]
+    },
+    {
+      "title": "Adobe adds a single switch to turn off generative AI in Photoshop and Lightroom",
+      "summary": "Adobe announced on 16 December a setting in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1 that disables generative features such as Generative Fill, Expand and Remove. Non-generative tools such as Select Subject keep working. Third-party AI plugins are not affected, and Adobe says finer-grained controls are coming.",
+      "why": "It answers sustained creator pushback and sets a precedent for opt-out controls in professional software.",
+      "impact": 2,
+      "tags": ["humanistic", "product"],
+      "story": null,
+      "sources": [
+        { "name": "Adobe", "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud", "date": "2026-12-16" }
+      ]
+    },
+    {
+      "title": "Mistral reportedly releases open-weight Nano and Flash 5 models",
+      "summary": "Startup Fortune reports Mistral released two open-weight models on 17 December, Nano and Flash 5, with Flash 5 at 422 billion parameters. This rests on a single secondary report and we could not find Mistral's own announcement, so treat it as unconfirmed.",
+      "why": "If confirmed, it adds a large European open-weight model competing with DeepSeek and Kimi. Check Mistral's own channels for licence and benchmarks.",
+      "impact": 2,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Startup Fortune", "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/", "date": "2026-12-17" }
+      ]
+    }
+  ]
+}
