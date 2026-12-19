@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-19",
+  "intro": "Beijing says Trump told Xi the US will export more chips, OpenAI rules out fully automated AI research, and Huawei says it shipped over a million Ascend AI products this year.",
+  "items": [
+    {
+      "title": "Beijing says Trump told Xi the US is willing to export more chips to China",
+      "summary": "China's foreign ministry said that at talks with Xi Jinping in Florida on the evening of 15 December, around the G20, Trump said the US was willing to export more chips to China and that the two sides agreed to cooperate on chips. The readout named no products, volumes or dates, and the US side has issued no account of its own. It follows Nvidia's reported suspension of shipments of several China-compliant chips and a senators' letter asking Commerce to revoke Nvidia's China licences.",
+      "why": "It is Beijing's account only, but it sets up another clash between the White House and Congress over export controls. Watch for a US readout and any licence changes before the trade truce expires on 10 January.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "hardtech"
+      ],
+      "story": {
+        "id": "nvidia-china-exports",
+        "title": "Nvidia, China and chip exports"
+      },
+      "sources": [
+        {
+          "name": "CNN (via KEYT)",
+          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijings-foreign-ministry-says/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Korea Times (AP)",
+          "url": "https://koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI says it is not pursuing full recursive self-improvement and renames its RSI team",
+      "summary": "Kai Chen, OpenAI's head of alignment, wrote on 14 December that the lab is not pursuing full recursive self-improvement, meaning a closed loop in which AI designs and trains successive models without humans reviewing results. OpenAI also renamed its 'RSI' team 'Research Intelligence'. We saw only secondary coverage, not OpenAI's post itself.",
+      "why": "It is a public line drawn by a frontier lab in the pause and self-improvement debate, days after Anthropic changed its own AI R&D risk rating. It is a stated intention, not an enforceable commitment.",
+      "impact": 3,
+      "tags": [
+        "safety"
+      ],
+      "story": {
+        "id": "ai-pause-debate",
+        "title": "The AI pause debate"
+      },
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/openai-renames-rsi-team-research-intelligence/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+      "summary": "Rotating chairman Eric Xu told Huawei's core supplier conference that Ascend shipments passed 1 million this year, ahead of expectations, and that insufficient supply remains the main bottleneck. He projects roughly tenfold Ascend growth over five years and urged suppliers to build capacity and local alternatives. The figures are company-stated; Bloomberg's wording is 'AI computing products', so the chip count is unclear.",
+      "why": "It shows how far China's domestic accelerator supply has come while Nvidia's China sales stall. HBM and fab capacity, not demand, are the limit to watch.",
+      "impact": 3,
+      "tags": [
+        "hardtech",
+        "policy"
+      ],
+      "story": {
+        "id": "nvidia-china-exports",
+        "title": "Nvidia, China and chip exports"
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/14/news-huawei-sees-ascend-shipments-growing-10x-in-five-years-chinas-ai-models-reaching-10t-parameters-in-2027/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "title": "Forbes ties Google's Mercor pause to a late-November hack that may also have hit OpenAI",
+      "summary": "New since Tuesday's edition: a Forbes follow-up on 15 December reportedly traces Google's pause to a cyberattack on Mercor in late November, not only the China dispute. Reports say Mercor Studio went offline on 29 November, and OpenAI may also have been affected. Mercor, Google and OpenAI declined to comment. The reporting relies on anonymous sources and its scope is unconfirmed.",
+      "why": "If confirmed, lab-specific training data sat with a third-party vendor that was breached. Expect labs to tighten vetting of data suppliers.",
+      "impact": 3,
+      "tags": [
+        "safety",
+        "finance"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/google-pauses-mercor-cyberattack/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/forbes-mercors-google-and-openai-pause-traced-to-late-november-cyberattack-not",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX reportedly developing its own AI chip with Broadcom",
+      "summary": "Reuters reported on 16 December, citing two people briefed on the plans, that SpaceX is developing an in-house AI chip with Broadcom. Production could start as early as mid-2028, though the design may not be final until 2029, and one source said TSMC would make it. Neither company has confirmed. We saw only secondary coverage of the Reuters report.",
+      "why": "Another large buyer is moving to custom silicon, which would add to the pressure on Nvidia's share. With a 2028 earliest date, it is a long-range signal.",
+      "impact": 2,
+      "tags": [
+        "hardtech",
+        "finance"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/spacex-reportedly-developing-ai-chip-broadcom/",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
