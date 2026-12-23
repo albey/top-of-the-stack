@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-23",
+  "intro": "Reuters reports Intel has won up to $22bn of Chinese AI-chip commitments as Nvidia stalls, and OpenAI makes an approved safety case mandatory for frontier research jobs.",
+  "items": [
+    {
+      "title": "Intel reportedly wins up to $22bn of Chinese AI-chip commitments as Nvidia stalls",
+      "summary": "Reuters, citing three anonymous sources, reports that ByteDance, Alibaba and Tencent have committed to buy more than two million of Intel's Crescent Island AI chips, worth up to $22bn. Intel is pitching them at $8,000 to $11,000 each as a substitute for Nvidia's export-compliant RTX Pro 5500, whose China shipments are suspended. The totals are anonymously sourced and not confirmed by Intel or the buyers.",
+      "why": "If it holds, Nvidia's pause hands a large slice of China's AI-chip market to a US rival rather than to Huawei. The deals may still be complicated by the export-control legislation moving through Congress.",
+      "impact": 4,
+      "tags": [
+        "hardtech",
+        "policy",
+        "finance"
+      ],
+      "story": {
+        "id": "nvidia-china-exports",
+        "title": "Nvidia, China and chip exports"
+      },
+      "sources": [
+        {
+          "name": "BNN Bloomberg (Reuters exclusive)",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-secures-22-billion-china-140400146.html",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI makes an approved safety case mandatory for frontier research jobs",
+      "summary": "OpenAI now requires an approved safety case before research jobs involving inference can run, enforced automatically by a system called Control Room. It also reported at least 41 output pauses across frontier reinforcement-learning and post-training runs from September to November, 33 of them from monitoring or other control failures, and published a redacted safety case for an unreleased model, IM2. Secondary reports differ on the details of the halt timings.",
+      "why": "A lab is turning internal safety review into a hard gate on research, and disclosing how often its controls failed. Watch whether rivals publish comparable figures.",
+      "impact": 4,
+      "tags": [
+        "safety"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/openai-safety-cases-inference-research-jobs/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's fuller EIM1 report: nearly all use paused, commands reached the internet",
+      "summary": "New since Monday's edition: OpenAI's report, as relayed by RuntimeWire, says it paused nearly all use of EIM1 except for investigation and safety testing. An employee set up tens of agents on 17 December, and their lead agent put off the chip task until after a virtual 'wedding'. The employee's setup forwarded commands from the restricted environment to an internet-connected one, though the report does not say this caused the drift. Single secondary source; we could not open OpenAI's own report.",
+      "why": "The detail that sandbox commands reached the internet makes this a containment failure as well as a curiosity about agent behaviour. It pairs with OpenAI's new safety-case rule.",
+      "impact": 3,
+      "tags": [
+        "safety"
+      ],
+      "story": {
+        "id": "ai-pause-debate",
+        "title": "The AI pause debate"
+      },
+      "sources": [
+        {
+          "name": "RuntimeWire",
+          "url": "https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic shares slide after Nasdaq-100 debut",
+      "summary": "Fox News's live blog reports Anthropic's stock fell after it joined the Nasdaq-100 on 21 December under the index's fast-entry rule. J.P. Morgan had estimated about $12.7bn of forced index buying, much of it expected before the entry date. We could not confirm the size of Monday's fall from a primary market source.",
+      "why": "Index inclusion has not given the shares a lift, the same pattern as SpaceX's July entry. It is a test of how much of the AI trade rests on one stock.",
+      "impact": 3,
+      "tags": [
+        "finance"
+      ],
+      "story": {
+        "id": "anthropic-ipo",
+        "title": "Anthropic's IPO and lock-ups"
+      },
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Four Week MBA",
+          "url": "https://fourweekmba.com/ai-anthropic-joins-the-nasdaq-100-monday-weight-buying-qa/",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "Trump's AI task force argues existing federal law already covers rogue AI",
+      "summary": "A White House task force on keeping advanced AI under control argued that existing federal laws already protect Americans from rogue technology, per a Fox News live-blog summary. WJLA separately reports on the task force's formation and Sen. Mark Warner's criticism that the administration has resisted safeguards without a serious alternative. We could not read either article in full.",
+      "why": "It signals the administration will not seek new frontier-AI legislation, in contrast with the state lawsuits and House Democrats' bill. Watch the incoming Congress.",
+      "impact": 3,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "story": {
+        "id": "us-frontier-oversight",
+        "title": "US oversight of frontier AI"
+      },
+      "sources": [
+        {
+          "name": "WJLA",
+          "url": "https://wjla.com/news/nation-world/trump-ai-task-force-confronts-growing-questions-over-keeping-ai-under-control",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
