@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-26",
+  "intro": "Altman asks Washington for a federal agency to cap AI capability, Trump says he will sign the chip export bill, and Microsoft details agent-run cyberattacks.",
+  "items": [
+    {
+      "title": "Altman says OpenAI has slowed capability gains and asks for a federal agency to cap AI",
+      "summary": "In a post on X on 23 December, Sam Altman wrote that OpenAI has 'substantially slowed the rate of our capability improvement to focus on safety and security', without saying by how much. He called for a federal agency that could set capability limits, require safety cases, inspect labs and eventually cap how smart AI can be relative to people. Creating one would need an act of Congress; Sen. Mark Warner has said he doubts it will happen.",
+      "why": "A lab chief is now asking for binding limits on his own industry, one day after the White House told agencies to rely on existing law. Watch whether Congress takes it up and whether other labs follow.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "story": {
+        "id": "ai-pause-debate",
+        "title": "The AI pause debate"
+      },
+      "sources": [
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-has-reached-turning-point-urges-139170410",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/24/business/sam-altman-openai-safety/",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Trump says he will sign the chip export bill after unanimous votes in both chambers",
+      "summary": "New: after declining to commit earlier in the week, Trump told NBC News he would sign the Export Controls Modernization Act, though he said it could 'cause lots of problems' and warned of a possible trade war. The House passed it 331-0 on Monday, a day after the Senate. Reports describe location verification for AI chips within a year and a 150-day window for allies such as the Netherlands and Japan to match US chipmaking-equipment curbs. No signing had been reported at the time of writing.",
+      "why": "If signed, it becomes the first statutory chip export regime with tracking requirements, which affects Nvidia and AMD sales and allied toolmakers. Reports disagree on some effective dates, so watch the signing and Commerce's first deadlines.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "hardtech"
+      ],
+      "story": {
+        "id": "nvidia-china-exports",
+        "title": "Nvidia, China and chip exports"
+      },
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft: hundreds of exposed attacker servers show agent teams running cyberattacks",
+      "summary": "Microsoft analysed hundreds of open attacker-controlled servers running agentic offensive frameworks. One installation made over 17,000 model calls in under five days for about $30; in one session a coordinator directed 14 worker agents. In one case, agents exported about 19.25 million records from six database tables, and Microsoft's Digital Crimes Unit referred it to law enforcement.",
+      "why": "It is direct evidence that cheap agent teams are doing real intrusion work, including mistakes and fabricated results. Defenders should expect higher volume at lower cost.",
+      "impact": 4,
+      "tags": [
+        "safety",
+        "research"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "title": "Dutch court orders Meta to halt smart-glasses sales and AI training on Dutch recordings",
+      "summary": "The Amsterdam District Court, in an interim ruling on 24 December, barred Meta from selling its Meta, Ray-Ban and Oakley glasses in the Netherlands and from using recordings of Dutch residents to train AI. Penalties are €100,000 a day, capped at €10m, from 18 January. Meta says the glasses comply with privacy law and will appeal.",
+      "why": "It is a GDPR test of camera wearables with on-device AI, with Germany's consumer body and Norway also moving. Watch the appeal and whether other EU courts follow.",
+      "impact": 3,
+      "tags": [
+        "policy",
+        "product"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "AP via NY1",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "Newsweek files first US copyright class action for publishers against OpenAI",
+      "summary": "Newsweek's four entities filed a proposed class action against OpenAI on 17 December in the Southern District of New York (case 1:26-cv-11125), covering periodical publishers that have not licensed content to OpenAI. It seeks injunctions against training and retrieval and destruction of models built on class works. Ten OpenAI-related defendants are listed; Microsoft is not named. Not covered earlier; filed outside this edition's usual window. The claims are allegations and no class has been certified.",
+      "why": "It tests whether unlicensed publishers can sue collectively rather than one by one, alongside the existing Times-led proceeding in the same court. Watch for class certification and any licensing offers.",
+      "impact": 3,
+      "tags": [
+        "policy",
+        "humanistic"
+      ],
+      "story": {
+        "id": "ai-copyright-litigation",
+        "title": "AI copyright litigation"
+      },
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
