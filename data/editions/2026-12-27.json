@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-27",
+  "intro": "A thin Sunday: China threatens retaliation over the US chip-export bill as Trump prepares to sign, plus a late catch of Anthropic's Claude 5.6 models.",
+  "items": [
+    {
+      "title": "China vows 'resolute countermeasures' over US chip bill and weighs a rare-earth export ban",
+      "summary": "New since Trump said he would sign: China's Commerce Ministry said it would 'assuredly take resolute countermeasures' if the Export Controls Modernization Act becomes law, and Reuters reported Beijing is weighing a broader rare-earth export ban in response. The bill passed the Senate unanimously and the House 331-0, and reached Trump in the same week the US and China agreed to extend their trade truce by six months, to 10 July 2027; no signing had been reported at the time of writing.",
+      "why": "The truce covers tariffs and rare-earth curbs but not export controls, so signing could reopen the dispute and put chip and rare-earth supply chains back in play. Watch whether Trump signs and whether Beijing acts before the truce date.",
+      "impact": 4,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "Business Today Malaysia (Reuters report)", "url": "https://www.businesstoday.com.my/2026/12/25/trump-to-sign-bill-tightening-chinas-access-to-us-ai-chips/", "date": "2026-12-25" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40455282", "date": "2026-12-25" },
+        { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/", "date": "2026-12-23" }
+      ]
+    },
+    {
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+      "summary": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6 on 21 December, promising gains in programming, document analysis and 3D object handling at the same prices. A weekly developer digest flagged that the 5.6 models break some API code, including no longer guaranteeing that a response matches a JSON schema. This is a late pickup from outside the usual window, sourced from secondary reports rather than Anthropic's own post.",
+      "why": "Teams relying on structured outputs should test before upgrading. Unchanged pricing makes the switch cheap if the schema change does not affect you.",
+      "impact": 3,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Forklog", "url": "https://forklog.com/en/anthropic-unveils-claude-opus-5-6-and-sonnet-5-6-with-new-filters-openais-gpt-ada-available-only-to-partners/", "date": "2026-12-21" },
+        { "name": "Everydev weekly digest", "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026", "date": "2026-12-25" }
+      ]
+    },
+    {
+      "title": "Musk says xAI will rush out a Grok 4.8 beta shortly after Christmas",
+      "summary": "Elon Musk said xAI will release at least a beta of Grok 4.8 shortly after Christmas, using a looped 1.8-trillion-parameter architecture originally planned for Grok 4.9. This is a stated plan, not a launch: xAI has published no release notes, benchmarks or pricing, and its news page lists Grok 4.7 (21 September) as the latest product post.",
+      "why": "Treat it as unconfirmed until xAI ships. If it does, it is the first test of a looped architecture at this scale.",
+      "impact": 2,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "CEOeconomy", "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr", "date": "2026-12-26" }
+      ]
+    },
+    {
+      "title": "Sarvam AI's FY26 loss widens to Rs 366 crore as GPU spending jumps 551%",
+      "summary": "The Bengaluru startup reported a net loss of Rs 366.05 crore, up from Rs 102.42 crore a year earlier, on operating revenue of Rs 45.07 crore (from Rs 1.50 crore). GPU and infrastructure spending rose to Rs 339.99 crore, 63.6% of expenses, and other income of about Rs 104 crore included an IndiaAI Mission grant.",
+      "why": "A sovereign-model builder whose compute bill is several times its revenue shows how dependent national AI efforts remain on state support.",
+      "impact": 2,
+      "tags": ["finance", "hardtech"],
+      "story": null,
+      "sources": [
+        { "name": "Inc42", "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-₹366-cr-as-gpu-costs-surge/", "date": "2026-12-25" },
+        { "name": "Entrackr", "url": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753", "date": "2026-12-25" }
+      ]
+    },
+    {
+      "title": "Anthropic doubles Claude Pro and Max usage limits from 25 to 31 December",
+      "summary": "Anthropic gave Claude Pro and Max subscribers double usage limits from 25 to 31 December. Coverage says OpenAI ran a similar Codex promotion, but its dates in the results looked like a 2025 carry-over, so that is unverified.",
+      "why": "A short window to run heavier agentic or coding workloads at no extra cost.",
+      "impact": 1,
+      "tags": ["product"],
+      "story": null,
+      "sources": [
+        { "name": "Ground News (via Techloy)", "url": "https://ground.news/article/openai-and-anthropic-roll-out-holiday-usage-boosts-for-ai-developers", "date": "2026-12-25" }
+      ]
+    }
+  ]
+}
