@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-29",
+  "intro": "Trump will let the chip export bill become law unsigned on 1 January, SK Hynix earmarks $10bn for AI, and OpenAI touts GPT-Ada's physics preprints.",
+  "items": [
+    {
+      "title": "Trump will not sign the chip export bill but lets it become law on 1 January",
+      "summary": "New since the 27 December edition: on 27 December Trump said on Truth Social he would not sign the Export Controls Modernization Act, reversing his earlier statement that he would, but would let it become law without his signature. Congress passed it unanimously (House 331-0). It tightens congressional oversight of advanced chip exports, requires chip tracking to curb smuggling and presses US allies to restrict chipmaking-equipment exports to China. Beijing has threatened 'resolute countermeasures' and Reuters has reported it is weighing a rare-earth export ban.",
+      "why": "The bill now takes effect regardless of the White House's reservations, so Commerce must implement it. Watch for Chinese retaliation in early January and for how the H200 licences are handled under the new notice rules.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "hardtech"
+      ],
+      "story": {
+        "id": "nvidia-china-exports",
+        "title": "Nvidia, China and chip exports"
+      },
+      "sources": [
+        {
+          "name": "CTV News (AP)",
+          "url": "https://www.ctvnews.ca/business/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "title": "SK Hynix to put about $10bn into an external AI and chip fund in 2027",
+      "summary": "SK Hynix's board approved paying 13.4 trillion won (about $10bn) into an externally managed AI and semiconductor fund in quarterly cash instalments through 2027, according to a 24 December regulatory filing. The company has not said where the money will go, and the amount and period may change. Its roughly $75bn 2026 shareholder-return policy is unchanged. This is a late pickup from outside the usual window.",
+      "why": "A memory maker with record profits is recycling cash into AI infrastructure and suppliers, which shows how much of the buildout is now funded from inside the supply chain. The fund's targets will be the thing to watch.",
+      "impact": 3,
+      "tags": [
+        "finance",
+        "hardtech"
+      ],
+      "story": {
+        "id": "ai-compute-financing",
+        "title": "Financing the AI compute buildout"
+      },
+      "sources": [
+        {
+          "name": "Business Today Malaysia",
+          "url": "https://www.businesstoday.com.my/2026/12/24/sk-hynix-to-invest-us10-billion-in-ai-semiconductors-in-2027/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/sk-hynix-10b-ai-chip-fund/",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI says GPT-Ada helped physicists on two theoretical-physics preprints",
+      "summary": "OpenAI said on 21 December that GPT-Ada, the first model in its Voyager programme, contributed to two unreviewed preprints: a de Sitter paper on accelerating cosmic expansion in M-theory (arXiv, 18 December) and a UC Santa Barbara lattice paper by Nathaniel Craig on real-time Standard Model simulation. The claims are self-reported: OpenAI's post gives no technical detail on the model or access terms, and one outlet notes the de Sitter paper's AI section names a different model.",
+      "why": "A second OpenAI science claim in a month, but with no controlled comparison and no peer review. Treat the contribution as unverified until independent physicists assess the papers.",
+      "impact": 3,
+      "tags": [
+        "research"
+      ],
+      "story": {
+        "id": "ai-maths",
+        "title": "AI does mathematics"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Xenospectrum",
+          "url": "https://xenospectrum.com/en/gpt-ada-physics-preprints-ai-disclosure/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Magica",
+          "url": "https://magica.com/news/openai-gpt-ada-physics-preprints",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "Epoch estimates Nvidia's AI chips used 6–9% of global EUV lithography capacity in 2026",
+      "summary": "Epoch AI's 22 December analysis puts Nvidia's flagship AI chips and their memory at roughly 6–9% of world EUV capacity in 2026, up from about 1% in 2023. It says Nvidia's EUV exposures rose about 72% from 2025 to 2026 while world capacity grew about 24–25%, with memory's share of those exposures reaching 58%. More than half of the 2026 total rests on a forecast from Nvidia's revenue guidance, so the range is an estimate. This is a late pickup from outside the usual window.",
+      "why": "Lithography capacity, not just chip demand, is becoming a binding constraint, and memory makers rather than TSMC alone are now a large part of it. Watch Epoch's projection of 6.3–11.0% for the first half of 2027.",
+      "impact": 3,
+      "tags": [
+        "hardtech",
+        "research"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft says AI agents wrote most of the new Windows 11 Photos Gallery front end",
+      "summary": "Microsoft's Jeff Teper said on 23 December that the Photos team rewrote the app from scratch in 1,021 commits over five weeks, with AI agents writing most of the Gallery front end, which became the default on Windows 11 on 16 November. The team started in Claude Code and moved to GitHub Copilot in May. The commit count and the AI-authorship claim are Microsoft's own, and the company told Windows Latest the commits covered the prototype; its write-up says agents kept reintroducing bugs the team had just fixed.",
+      "why": "A shipping, mass-market Windows feature built mainly by agents is a concrete data point on AI coding at scale, though commits measure activity, not quality.",
+      "impact": 2,
+      "tags": [
+        "product"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "gHacks",
+          "url": "https://ghacks.net/2026/12/25/windows-11-photos-gallery-ai-agents-microsoft",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Windows Report",
+          "url": "https://windowsreport.com/claude-and-copilot-helped-microsoft-rebuild-photos-app-with-over-1000-ai-written-commits/",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  ]
+}
