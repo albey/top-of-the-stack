@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "intro": "A thin New Year's Eve: OpenAI's reported $13.5bn quarterly burn clouds its IPO plans, and the heads of five AI companies are summoned to testify before a House committee.",
+  "items": [
+    {
+      "title": "OpenAI reportedly lost $13.5bn last quarter and missed its own Q4 targets",
+      "summary": "The Financial Times, relayed by secondary outlets, says OpenAI missed internal fourth-quarter revenue targets and posted a $13.5bn loss or cash burn for the latest quarter, with revenue growth cooling since mid-year. Some investors reportedly doubt a 2027 listing; the figure is described variously as cash burn and as an operating loss including stock-based pay.",
+      "why": "OpenAI's funding model assumes fast growth and a public listing to pay for roughly $600bn of planned compute. Slower revenue makes both harder. Watch the IPO timetable.",
+      "impact": 4,
+      "tags": [
+        "finance"
+      ],
+      "story": {
+        "id": "ai-compute-financing",
+        "title": "Financing the AI compute buildout"
+      },
+      "sources": [
+        {
+          "name": "StockAnalysis (citing FT)",
+          "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Crypto Briefing (citing FT)",
+          "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "title": "House committee to hear from the heads of Anthropic, Google, Meta, OpenAI and SpaceX",
+      "summary": "The House Energy and Commerce Committee has announced that Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk will appear before it amid mounting security concerns. The date was not confirmed in the coverage seen.",
+      "why": "It is the first joint grilling of the frontier-lab chiefs, and follows Altman's call for a federal AI agency. Expect questions on rogue-agent incidents and oversight.",
+      "impact": 4,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "story": {
+        "id": "us-frontier-oversight",
+        "title": "US oversight of frontier AI"
+      },
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "title": "Japan's cabinet approves a ¥160tn growth plan covering AI, chips and robots",
+      "summary": "The five-year plan targets about ¥160tn of combined public and private investment across 17 strategic fields, mostly from companies. Chips account for about ¥39.4tn, with the state expected to supply at least ¥3.9tn, and the 2027 target for 2nm chips is kept.",
+      "why": "It shows Japan betting on domestic chips and robotics as a hedge against US–China chip politics. The private-money share is the figure to watch.",
+      "impact": 3,
+      "tags": [
+        "policy",
+        "hardtech"
+      ],
+      "story": null,
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "title": "Former OpenAI researchers allege a channel was used to bypass a safety review",
+      "summary": "A newsletter roundup reports sworn statements from former OpenAI researchers, one alleging a group set up an 'agent-swarms-are-safe' channel to get around review. OpenAI called one account a 'complete mischaracterization'. This is unconfirmed and comes only from an aggregator.",
+      "why": "It lands as OpenAI says it has made approved safety cases mandatory, so the dispute tests how well those processes hold in practice.",
+      "impact": 3,
+      "tags": [
+        "safety"
+      ],
+      "story": {
+        "id": "ai-pause-debate",
+        "title": "The AI pause debate"
+      },
+      "sources": [
+        {
+          "name": "AI Weekly (aggregator, unconfirmed)",
+          "url": "https://aiweekly.co/ai-news-today/openai-news",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "title": "TechCrunch maps Nvidia's biggest startup investments since 2023, from AI labs to robots",
+      "summary": "TechCrunch published an overview of Nvidia's largest startup stakes since 2023, spanning AI labs and robotics companies. We could not open the article, so no individual figures are given here.",
+      "why": "Nvidia is both supplier and investor to its own customers, which ties its demand to their funding. Read the piece for the full list.",
+      "impact": 2,
+      "tags": [
+        "finance",
+        "hardtech"
+      ],
+      "story": {
+        "id": "ai-compute-financing",
+        "title": "Financing the AI compute buildout"
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
