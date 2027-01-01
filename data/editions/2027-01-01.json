@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "intro": "A thin New Year's Day: the chip export law takes effect without Trump's signature, Google confirms code from two Gemini models was stolen, and several US state AI laws start.",
+  "items": [
+    {
+      "title": "US chip export law takes effect without Trump's signature, with $1.2m penalties",
+      "summary": "The Export Controls Modernization Act of 2026 became law on 1 January after Trump said he would not sign it but would let it proceed. Reports say it bars Blackwell-class chips from China, leaves less advanced parts such as the H200 permitted, requires licences for covered chips, raises civil penalties from about $374,000 to $1.2m per violation and calls for location verification on exported chips. China has vowed 'resolute countermeasures' and is reportedly weighing rare earth export bans.",
+      "why": "China-facing AI chip limits are now statute rather than executive policy, so a later administration cannot simply reverse them. Watch for Beijing's rare earth response and how Commerce writes the licensing rules.",
+      "impact": 4,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "Chip Dispatch", "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s", "date": "2026-12-31" },
+        { "name": "TECHi", "url": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/", "date": "2026-12-31" }
+      ]
+    },
+    {
+      "title": "Google says an attacker stole code from two Gemini 4 models in a cloud breach",
+      "summary": "Google disclosed that an attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon from a standalone cloud testing environment on 24 and 25 December, using a flaw tied to an employee credential. Alphabet filed an 8-K calling it a material cybersecurity incident. Google says it has found no tampering, insider involvement or access to customer, user or training data, and has not said how much code was taken or whether weights were included.",
+      "why": "Experts quoted in coverage call it the first confirmed theft of AI technology from a major US tech company. Watch for whether weights were taken and whether the stolen code surfaces in rival models. Details come from secondary coverage of Google's statement; we could not open Google's own post.",
+      "impact": 4,
+      "tags": ["safety", "product"],
+      "story": { "id": "gemini-code-theft", "title": "Gemini model code theft" },
+      "sources": [
+        { "name": "Al Jazeera", "url": "https://aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models", "date": "2026-12-30" },
+        { "name": "South China Morning Post", "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach", "date": "2026-12-30" }
+      ]
+    },
+    {
+      "title": "New York's RAISE Act and Colorado's rewritten AI Act start on 1 January",
+      "summary": "New York's RAISE Act frontier-model safety law takes effect, covering companies with more than $500m in revenue and requiring safety incidents to be reported to the state within 72 hours. Colorado's SB 26-189, which replaces its 2024 AI Act, and a public-chatbot law (HB 26-1263) also begin, and California has several chatbot and workplace-AI measures dated 2027. Sources differ on the total count of laws starting.",
+      "why": "Compliance duties for frontier developers and for employers using AI in hiring now bite at state level despite the federal preemption debate. Watch for first incident reports and any court challenge. Details are from secondary law-firm and press summaries, not the statutes.",
+      "impact": 3,
+      "tags": ["policy", "safety"],
+      "story": null,
+      "sources": [
+        { "name": "Morrison Foerster", "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar", "date": "2026-12-02" },
+        { "name": "Bloomberg Law", "url": "https://news.bloomberglaw.com/ip-law/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check", "date": "2026-12-31" }
+      ]
+    },
+    {
+      "title": "OpenAI adds seven unpublished internal models to its capability index, showing a 22-point 2026 gain",
+      "summary": "OpenAI updated its 'Research acceleration: the jagged frontier' report on 23 December, adding seven unreleased internal models to its ECI capability measure. On that measure the 2026 gain is 22 points, against 9 in 2025. This is OpenAI's own metric and is self-reported; we have not seen the report itself.",
+      "why": "It suggests the best internal models are well ahead of what is shipped, but the index is OpenAI's own, so treat the comparison with caution.",
+      "impact": 2,
+      "tags": ["research", "product"],
+      "story": null,
+      "sources": [
+        { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/openai-seven-unpublished-internal-models/", "date": "2026-12-23" }
+      ]
+    },
+    {
+      "title": "OpenAI ends 2026 private, with an ad test for free and Go users planned",
+      "summary": "A year-end review says OpenAI stayed private through 2026 and shipped GPT-6.3 Astra on 11 December, less than a month after a poorly received earlier model. It says an ad test is planned for US users on the free and Go plans. This is a single secondary roundup and is unconfirmed.",
+      "why": "Advertising would be a new revenue line for a company facing heavy losses. Watch for OpenAI confirming the test.",
+      "impact": 2,
+      "tags": ["finance", "product"],
+      "story": { "id": "ai-compute-financing", "title": "Financing the AI compute buildout" },
+      "sources": [
+        { "name": "Journal Arta", "url": "https://journalarta.com/en/2026/12/31/openai-2026-chatgpt-model-ipo-prediction/", "date": "2026-12-31" }
+      ]
+    }
+  ]
+}
