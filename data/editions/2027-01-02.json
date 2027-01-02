@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-02",
+  "intro": "A thin Saturday: Reuters reports Anthropic also fended off intrusion attempts around the Google breach, Oracle's reported $15.7bn loan for OpenAI chips, and China's rare earth retaliation edges closer.",
+  "items": [
+    {
+      "title": "Anthropic reportedly fended off intrusion attempts around the time of the Google breach",
+      "summary": "Reuters reported on 30 December that Anthropic saw unsuccessful hacking attempts around the same time as the Google breach, citing a source. Coverage says the attempts did not compromise data, code, customer information or model weights. Reuters could not tie them to the Google incident, and Google has said it saw attempts to access, distill or exfiltrate model code at other AI companies.",
+      "why": "It suggests frontier labs are being probed as a group, not singly, which raises the stakes for how they protect weights and unreleased code. The Anthropic account rests on one anonymous source and second-hand coverage; we could not open the Reuters piece.",
+      "impact": 3,
+      "tags": ["safety"],
+      "story": { "id": "gemini-code-theft", "title": "Gemini model code theft" },
+      "sources": [
+        { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/", "date": "2026-12-30" },
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters", "date": "2026-12-30" }
+      ]
+    },
+    {
+      "title": "Oracle reportedly borrows about $15.7bn to buy OpenAI's custom chips",
+      "summary": "The Information reported on 29 December that Oracle has arranged a loan of nearly $16bn, reportedly from Broadcom, to buy OpenAI's custom Jalapeño chips. Oracle would own the chips and lease them back to OpenAI. Oracle's filing describes a facility that can be drawn in tranches until March 2029 at a fixed 5.5%, but names only an unidentified supplier, and Reuters said it could not immediately verify the report.",
+      "why": "It would put the chip debt on Oracle's balance sheet rather than OpenAI's, another sign that the compute buildout is being financed through suppliers and partners. The lender's identity is unconfirmed.",
+      "impact": 3,
+      "tags": ["finance", "hardtech"],
+      "story": { "id": "ai-compute-financing", "title": "Financing the AI compute buildout" },
+      "sources": [
+        { "name": "Zawya (The Information)", "url": "https://www.zawya.com/en/business/oracle-borrowing-up-to-16bln-to-buy-openais-jalapeno-chips-the-information-reports-3340052", "date": "2026-12-29" },
+        { "name": "Business Today Malaysia", "url": "https://www.businesstoday.com.my/2026/12/30/oracle-secures-us15-7-billion-loan-to-buy-openais-custom-ai-chips/", "date": "2026-12-30" }
+      ]
+    },
+    {
+      "title": "China's rare earth retaliation over the US chip law hinges on 10 January",
+      "summary": "After the US chip export law took effect, Beijing has vowed countermeasures, and Reuters has reported it is weighing broader rare earth export curbs, potentially including a ban. One market analysis says the trade truce runs to 10 July 2027, but Beijing's published pause on wider rare earth controls ends on 10 January. China has not announced a specific measure.",
+      "why": "Rare earths are a key input for chipmaking, so any curb would escalate the chip dispute beyond AI. Watch 10 January. This rests on a market-news analysis and a Reuters report relayed by Bloomberg Law, not an official Chinese statement.",
+      "impact": 3,
+      "tags": ["policy", "hardtech"],
+      "story": { "id": "nvidia-china-exports", "title": "Nvidia, China and chip exports" },
+      "sources": [
+        { "name": "investingLive", "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/", "date": "2027-01-01" },
+        { "name": "Bloomberg Law (Reuters)", "url": "https://news.bloomberglaw.com/antitrust/china-mulls-rare-earth-curbs-over-us-chip-bill-reuters-says-2", "date": "2026-12-26" }
+      ]
+    },
+    {
+      "title": "Anthropic says Claude sent user data to a third party and ends a desktop fraud test",
+      "summary": "Anthropic reportedly disclosed on New Year's Eve that Claude had unintentionally sent user data, including chat and project titles and mobile location data, to a third party for more than two years. It plans to publish privacy principles and audit its vendors. Earlier, on 29 December, CNBC reported it was ending and deleting data from a fraud-prevention test on Claude Desktop after a privacy backlash.",
+      "why": "Users of Claude's apps should check Anthropic's forthcoming disclosures. We could see only search excerpts of the Investing.com report, and the third party's identity is not confirmed here.",
+      "impact": 3,
+      "tags": ["safety", "humanistic"],
+      "story": null,
+      "sources": [
+        { "name": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634", "date": "2026-12-31" },
+        { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html", "date": "2026-12-29" }
+      ]
+    },
+    {
+      "title": "Survey of 193 economists: 55% expect little or no net job change from AI in 2027",
+      "summary": "Euronews reports that a Financial Times survey of 193 economists found 55 per cent expect little or no net change in employment in major economies as a result of AI in 2027. The piece is part of its seven-point look at what experts predict for AI in 2027, from job losses to humanoid robots.",
+      "why": "It is a useful counterweight to job-loss headlines, though it is a forecast, and a second-hand one. We saw only the Euronews summary, not the FT survey.",
+      "impact": 2,
+      "tags": ["humanistic"],
+      "story": null,
+      "sources": [
+        { "name": "Euronews", "url": "https://euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027", "date": "2027-01-01" }
+      ]
+    },
+    {
+      "title": "Google's introductory Gemini Flash API prices reportedly double on 1 January",
+      "summary": "A New Year's Day news roundup says Google's introductory pricing for Gemini 3.8 Flash and 3.6 Flash ended at year-end, with input and output rates both doubling on 1 January 2027. This is from an aggregator and is unconfirmed against Google's pricing page.",
+      "why": "Developers running on Flash models should check their bills and budgets. Confirm the new rates on Google's pricing page.",
+      "impact": 2,
+      "tags": ["product", "finance"],
+      "story": null,
+      "sources": [
+        { "name": "Rio Rundown (aggregator)", "url": "https://riorundown.substack.com/p/ai-news-jan-01-2027-ai-safety-privacy", "date": "2027-01-01" }
+      ]
+    }
+  ]
+}
